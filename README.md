@@ -1,2 +1,2 @@
 # FarmaSalud-Frontend
-Fronend del proyecto final de taller de base de datos 
+Frontend del proyecto final de taller de base de datos 
